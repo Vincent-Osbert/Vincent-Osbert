@@ -15,8 +15,8 @@ Data Science undergraduate at Universitas Brawijaya (Indonesia). I use SQL and P
 
 | Result | Competition | Task |
 |---|---|---|
-| 4th place (national final, top 5) | ACTION 2026 Data Mining, HIMASADA UNESA | Indonesian public-service comment topic and sentiment classification, IndoBERT, private macro F1 0.688 |
-| Top 5 national finalist | DataQuest 5.0, Universitas Airlangga | Life-satisfaction prediction for 95,609 survey respondents, QWK 0.484 |
+| 4th place (national final) | ACTION 2026 Data Mining, HIMASADA UNESA | Indonesian public-service comment topic and sentiment classification, IndoBERT, private macro F1 0.688 |
+| 4th place (national final) | DataQuest 5.0, Universitas Airlangga | Life-satisfaction prediction for 95,609 survey respondents, QWK 0.484 |
 | 8th of 260 teams (private LB) | ARA ITS 7.0 | Pothole segmentation, SegFormer MiT-B5, Dice 0.804 · [repo](https://github.com/Vincent-Osbert/ara-its-pothole-segmentation) |
 | 9th of 37 teams (private LB) | National Statistics Challenge 2026 | Air humidity forecasting from IoT sensors, 4-model ensemble with chronological CV, RMSE 3.91 · [repo](https://github.com/Vincent-Osbert/nsc-2026-air-humidity-forecasting) |
 
